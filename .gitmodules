@@ -1,0 +1,32 @@
+[submodule "eurorack-musicthing-Voltages-Expander"]
+	path = eurorack-musicthing-Voltages-Expander
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-Voltages-Expander
+	branch = main
+[submodule "eurorack-musicthing-TuringMixExpander"]
+	path = eurorack-musicthing-TuringMixExpander
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-TuringMixExpander
+	branch = main
+[submodule "eurorack-musicthing-TuringMachine"]
+	path = eurorack-musicthing-TuringMachine
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-TuringMachine
+	branch = main
+[submodule "eurorack-musicthing-RadioMusic"]
+	path = eurorack-musicthing-RadioMusic
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-RadioMusic
+	branch = main
+[submodule "eurorack-musicthing-RadioMusicSMD"]
+	path = eurorack-musicthing-RadioMusicSMD
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-RadioMusicSMD
+	branch = main
+[submodule "eurorack-musicthing-Spring-Reverb-Mk-2"]
+	path = eurorack-musicthing-Spring-Reverb-Mk-2
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-Spring-Reverb-Mk-2
+	branch = main
+[submodule "eurorack-musicthing-Mikrophonie"]
+	path = eurorack-musicthing-Mikrophonie
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-Mikrophonie
+	branch = main
+[submodule "eurorack-musicthing-RawWaves"]
+	path = eurorack-musicthing-RawWaves
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-RawWaves
+	branch = main
