@@ -30,3 +30,6 @@
 	path = eurorack-musicthing-RawWaves
 	url = git@git-rhino:rhinocerose/eurorack-musicthing-RawWaves
 	branch = main
+[submodule "eurorack-musicthing-8mu_Public"]
+	path = eurorack-musicthing-8mu_Public
+	url = git@git-rhino:rhinocerose/eurorack-musicthing-8mu_Public
